@@ -1,0 +1,10 @@
+../Core/Src/main.c:89:6:WakeUpMPU6050	32	static
+../Core/Src/main.c:95:6:MPU6050_Init	32	static
+../Core/Src/main.c:116:6:MPU6050_ReadAccelGyro	24	static
+../Core/Src/main.c:132:6:ConvertToRealUnits	8	static
+../Core/Src/main.c:145:6:Average_Sensor_Data	16	static
+../Core/Src/main.c:155:6:Prepare_Packet	24	static
+../Core/Src/main.c:188:6:Debug_Print_Packet	120	static
+../Core/Src/main.c:202:5:main	280	static
+../Core/Src/main.c:302:6:SystemClock_Config	88	static
+../Core/Src/main.c:353:6:Error_Handler	4	static,ignoring_inline_asm
